@@ -33,21 +33,21 @@ Precedence Rules:
 
 For more info, see the Oracle documentation article "Storage of Null Values": http://goo.gl/XILW5
 
-,,,
+```
   SELECT first_name, last_name, job_id, salary FROM employees
   WHERE job_id = 'IT_PROG'
   OR job_id = 'SA_MAN'
   AND salary > 10000;
-,,,
+```
 
 Therefore, Oracle evaluated job_id='SA_MAN' AND salary>1000 first, and then performed the OR with job_id='IT_PROG'
 
-'''
+```
   SELECT first_name, last_name, job_id, salary FROM employees
   WHERE (job_id = 'IT_PROG'
   OR job_id = 'SA_MAN')
   AND salary > 10000;
-'''
+```
 
 Because we used parentheses in this example, the OR clause will be evaluated before the AND clause
 
