@@ -9,7 +9,7 @@ The latest revision to the ANSI/ISO SQL standard is called SQL:2008: http://goo.
 
 Wildcard Searches: (used with LIKE and BETWEEN)
   * '%' = >= 0 characters
-  *  under_score_ = 1 character
+  *  under_score_ = _1 character_
 	
 ```
   WHERE hire_date LIKE '%98'
