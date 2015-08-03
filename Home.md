@@ -11,11 +11,11 @@ Wildcard Searches: (used with LIKE and BETWEEN)
   * '%' = >= 0 characters
   *  under_score_ = 1 character
 	
-	´´´
+	```
               WHERE hire_date LIKE '%98'
 	      last_name LIKE 'S%'
 	      first_name LIKE '_ith%'
-´´´
+```
 
 For more info, please read the Oracle documentation article "Overview of Regular Expressions": http://goo.gl/C6fkv
 
