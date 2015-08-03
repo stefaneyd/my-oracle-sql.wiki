@@ -2,14 +2,14 @@ here is a legal direct download link to EF Codd's legendary paper: http://goo.gl
 
 The latest revision to the ANSI/ISO SQL standard is called SQL:2008: http://goo.gl/HI1DR
 
-	* DDL (Data Definition Language) = create, alter, drop
-	* DML (Data Manipulation Language) = select, insert, update, delete
-	* DCL (Data Control Language) = grant, revoke
-	* TxCL (Trance Action Control Statements) = commit, rollback, savepoint
+  * DDL (Data Definition Language) = create, alter, drop
+  * DML (Data Manipulation Language) = select, insert, update, delete
+  * DCL (Data Control Language) = grant, revoke
+  * TxCL (Trance Action Control Statements) = commit, rollback, savepoint
 
 Wildcard Searches: (used with LIKE and BETWEEN)
-	* '%' = >= 0 characters
-	*  under_score_ = 1 character
+  * '%' = >= 0 characters
+  *  under_score_ = 1 character
 	
 	'''
               WHERE hire_date LIKE '%98'
@@ -21,24 +21,24 @@ For more info, please read the Oracle documentation article "Overview of Regular
 
 Precedence Rules:
 	Paren = override = explicit
-		#1. Arithmetic
-		#2. Concat
-		#3. Comparisons
-		#4. IS (NOT) Null, LIKE, (NOT) IN
-		#5. (NOT) BETWEEN
-		#6. Notequal
-		#7. NOT
-		#8. AND
-		#9. OR
+  1. Arithmetic
+  2. Concat
+  3. Comparisons
+  4. IS (NOT) Null, LIKE, (NOT) IN
+  5. (NOT) BETWEEN
+  6. Notequal
+  7. NOT
+  8. AND
+  9. OR
 
 For more info, see the Oracle documentation article "Storage of Null Values": http://goo.gl/XILW5
 
-'''
+,,,
 SELECT first_name, last_name, job_id, salary FROM employees
 WHERE job_id = 'IT_PROG'
 OR job_id = 'SA_MAN'
 AND salary > 10000;
-'''
+,,,
 
 Therefore, Oracle evaluated job_id='SA_MAN' AND salary>1000 first, and then performed the OR with job_id='IT_PROG'
 
