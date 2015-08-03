@@ -11,10 +11,10 @@ Wildcard Searches: (used with LIKE and BETWEEN)
   * '%' = >= 0 characters
   *  under_score_ = 1 character
 	
-	```
-              WHERE hire_date LIKE '%98'
-	      last_name LIKE 'S%'
-	      first_name LIKE '_ith%'
+```
+  WHERE hire_date LIKE '%98'
+  last_name LIKE 'S%'
+  first_name LIKE '_ith%'
 ```
 
 For more info, please read the Oracle documentation article "Overview of Regular Expressions": http://goo.gl/C6fkv
@@ -34,24 +34,24 @@ Precedence Rules:
 For more info, see the Oracle documentation article "Storage of Null Values": http://goo.gl/XILW5
 
 ,,,
-SELECT first_name, last_name, job_id, salary FROM employees
-WHERE job_id = 'IT_PROG'
-OR job_id = 'SA_MAN'
-AND salary > 10000;
+  SELECT first_name, last_name, job_id, salary FROM employees
+  WHERE job_id = 'IT_PROG'
+  OR job_id = 'SA_MAN'
+  AND salary > 10000;
 ,,,
 
 Therefore, Oracle evaluated job_id='SA_MAN' AND salary>1000 first, and then performed the OR with job_id='IT_PROG'
 
 '''
-SELECT first_name, last_name, job_id, salary FROM employees
-WHERE (job_id = 'IT_PROG'
-OR job_id = 'SA_MAN')
-AND salary > 10000;
+  SELECT first_name, last_name, job_id, salary FROM employees
+  WHERE (job_id = 'IT_PROG'
+  OR job_id = 'SA_MAN')
+  AND salary > 10000;
 '''
 
 Because we used parentheses in this example, the OR clause will be evaluated before the AND clause
 
 
 Single-Row Functions
-	* Expression: http://goo.gl/ekuaN
-	* Function: http://goo.gl/9rih
+  * Expression: http://goo.gl/ekuaN
+  * Function: http://goo.gl/9rih
